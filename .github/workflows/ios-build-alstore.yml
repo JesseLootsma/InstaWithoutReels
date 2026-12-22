@@ -1,0 +1,136 @@
+
+name: InstaFreedom iOS Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  DEVELOPER_DIR: /Applications/Xcode_15.4.app/Contents/Developer
+  XCODE_SCHEME: InstaFreedom
+  PROJECT_PATH: ios/InstaFreedom.xcodeproj
+  BUILD_CONFIGURATION: Release
+
+jobs:
+  simulator:
+    name: Build iOS Simulator
+    runs-on: macos-14
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s "$DEVELOPER_DIR"
+          xcodebuild -version
+
+      - name: Build Simulator App
+        run: |
+          set -o pipefail
+
+          xcodebuild \
+            -project "$PROJECT_PATH" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration "$BUILD_CONFIGURATION" \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            clean build
+
+      - name: Upload Simulator App
+        uses: actions/upload-artifact@v4
+        with:
+          name: InstaFreedom-Simulator
+          path: build/Build/Products/Release-iphonesimulator/InstaFreedom.app
+          retention-days: 7
+
+  ipa:
+    name: Build Unsigned IPA for AltStore
+    runs-on: macos-14
+    timeout-minutes: 40
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s "$DEVELOPER_DIR"
+          xcodebuild -version
+
+      - name: Archive iOS App
+        run: |
+          set -o pipefail
+
+          xcodebuild \
+            -project "$PROJECT_PATH" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration "$BUILD_CONFIGURATION" \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/InstaFreedom.xcarchive \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean archive
+
+      - name: Package Unsigned IPA
+        run: |
+          set -e
+
+          APP_PATH="build/InstaFreedom.xcarchive/Products/Applications/InstaFreedom.app"
+
+          if [ ! -d "$APP_PATH" ]; then
+            echo "::error::Application not found in archive"
+            exit 1
+          fi
+
+          mkdir -p build/ipa/Payload
+
+          cp -R "$APP_PATH" build/ipa/Payload/InstaFreedom.app
+
+          cd build/ipa
+          zip -r -q InstaFreedom.ipa Payload
+
+          echo "IPA created successfully"
+
+      - name: Upload IPA for AltStore
+        uses: actions/upload-artifact@v4
+        with:
+          name: InstaFreedom-AltStore
+          path: build/ipa/InstaFreedom.ipa
+          retention-days: 30
+
+  test:
+    name: Run Unit Tests
+    runs-on: macos-14
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s "$DEVELOPER_DIR"
+
+      - name: Run Tests
+        run: |
+          set -o pipefail
+
+          xcodebuild \
+            -project "$PROJECT_PATH" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration Debug \
+            -destination 'platform=iOS Simulator,name=iPhone 15,OS=latest' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            test
