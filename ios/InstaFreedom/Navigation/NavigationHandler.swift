@@ -8,6 +8,7 @@
 import Foundation
 import WebKit
 
+@MainActor
 struct NavigationHandler {
     static let allowlistedAccounts = [
         "neptunia24heren1",

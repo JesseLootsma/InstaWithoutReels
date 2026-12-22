@@ -31,7 +31,7 @@ struct WebView: UIViewRepresentable {
     }
 
     func makeUIView(context: Context) -> WKWebView {
-        let webView = FilteredWebView(frame: .zero, settings: settings, appState: appState)
+        let webView = ConfiguredWebView(frame: .zero, settings: settings, appState: appState)
         webView.navigationDelegate = context.coordinator
         webView.uiDelegate = context.coordinator
         webView.allowsBackForwardNavigationGestures = true
@@ -138,7 +138,7 @@ struct WebView: UIViewRepresentable {
 }
 
 /// Custom WKWebView subclass for additional configuration
-final class FilteredWebView: WKWebView {
+final class ConfiguredWebView: WKWebView {
     init(frame: CGRect, settings: SettingsStore, appState: AppState) {
         let config = Self.makeConfiguration(settings: settings)
         super.init(frame: frame, configuration: config)

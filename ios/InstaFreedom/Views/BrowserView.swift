@@ -40,7 +40,8 @@ struct BrowserView: View {
                 canGoForward: $canGoForward,
                 isLoading: $isLoading,
                 progress: $progress,
-                currentURL: $currentURL
+                currentURL: $currentURL,
+                pendingNavigation: $pendingNavigation
             )
             .ignoresSafeArea(edges: .bottom)
 
@@ -217,6 +218,7 @@ struct WebViewRepresentable: UIViewRepresentable {
     @Binding var isLoading: Bool
     @Binding var progress: Double
     @Binding var currentURL: URL?
+    @Binding var pendingNavigation: URL?
 
     func makeUIView(context: Context) -> WKWebView {
         let config = WKWebViewConfiguration()
@@ -247,6 +249,13 @@ struct WebViewRepresentable: UIViewRepresentable {
     }
 
     func updateUIView(_ webView: WKWebView, context: Context) {}
+
+    static func dismantleUIView(_ webView: WKWebView, coordinator: Coordinator) {
+        webView.removeObserver(coordinator, forKeyPath: "canGoBack")
+        webView.removeObserver(coordinator, forKeyPath: "canGoForward")
+        webView.removeObserver(coordinator, forKeyPath: "estimatedProgress")
+        webView.removeObserver(coordinator, forKeyPath: "url")
+    }
 
     func makeCoordinator() -> Coordinator {
         Coordinator(self)
@@ -342,13 +351,6 @@ struct WebViewRepresentable: UIViewRepresentable {
             }
         }
 
-        deinit {
-            webView?.removeObserver(self, forKeyPath: "canGoBack")
-            webView?.removeObserver(self, forKeyPath: "canGoForward")
-            webView?.removeObserver(self, forKeyPath: "estimatedProgress")
-            webView?.removeObserver(self, forKeyPath: "url")
-        }
-
         // MARK: - Filter Injection
 
         private func injectFilters(into webView: WKWebView) {
@@ -367,10 +369,10 @@ struct WebViewRepresentable: UIViewRepresentable {
     }
 }
 
-// MARK: - FilteredWebView (reusing from WebView.swift)
+// MARK: - FilteredWebView
 
 final class FilteredWebView: WKWebView {
-    init(frame: CGRect, configuration: WKWebViewConfiguration) {
+    override init(frame: CGRect, configuration: WKWebViewConfiguration) {
         super.init(frame: frame, configuration: configuration)
         self.customUserAgent = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
     }

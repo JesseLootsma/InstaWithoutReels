@@ -161,6 +161,8 @@ body { font-size: 16px; }
 | `BrowserView` | SwiftUI wrapper + toolbar |
 
 ### Testing Filters
+The CI workflow builds Debug and Release simulator apps; the project does not yet have a unit-test target.
+
 1. Open Instagram in Safari on macOS
 2. Open Web Inspector (Develop menu)
 3. Paste filter script from `ContentFilter.makeFilterScript()` into Console
@@ -180,7 +182,7 @@ cd ios
 xcodebuild -project InstaFreedom.xcodeproj \
   -scheme InstaFreedom \
   -configuration Release \
-  -destination 'platform=iOS Simulator,name=iPhone 15' \
+  -destination 'generic/platform=iOS Simulator' \
   -derivedDataPath build \
   clean build
 

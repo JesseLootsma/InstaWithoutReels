@@ -7,6 +7,7 @@
 
 import SwiftUI
 import MessageUI
+import WebKit
 
 struct SettingsView: View {
     @EnvironmentObject var settings: SettingsStore

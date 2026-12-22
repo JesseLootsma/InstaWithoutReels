@@ -7,6 +7,7 @@
 
 import Foundation
 
+@MainActor
 enum ContentFilter {
     // MARK: - Allowlisted Accounts
     static let defaultAllowlist = [
@@ -428,7 +429,7 @@ enum ContentFilter {
         (function() {
             const style = document.createElement('style');
             style.id = 'instafreedom-css';
-            style.textContent = `\` + "\(escapedCSS)" + "\`;
+            style.textContent = `\(escapedCSS)`;
             document.head.appendChild(style);
         })();
         """
