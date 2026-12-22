@@ -7,32 +7,32 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		8D1107262A684F8900B5C8A3 /* InstaFreedomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D1107252A684F8900B5C8A3 /* InstaFreedomApp.swift */; };
-		8D1107282A684F8900B5C8A3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D1107272A684F8900B5C8A3 /* ContentView.swift */; };
-		8D11072A2A684F8900B5C8A3 /* BrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D1107292A684F8900B5C8A3 /* BrowserView.swift */; };
-		8D11072C2A684F8900B5C8A3 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D11072B2A684F8900B5C8A3 /* SettingsView.swift */; };
-		8D11072E2A684F8900B5C8A3 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D11072D2A684F8900B5C8A3 /* WebView.swift */; };
-		8D1107302A684F8900B5C8A3 /* ContentFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D11072F2A684F8900B5C8A3 /* ContentFilter.swift */; };
-		8D1107322A684F8900B5C8A3 /* NavigationHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D1107312A684F8900B5C8A3 /* NavigationHandler.swift */; };
-		8D1107342A684F8900B5C8A3 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D1107332A684F8900B5C8A3 /* SettingsStore.swift */; };
-		8D1107362A684F8900B5C8A3 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8D1107352A684F8900B5C8A3 /* Info.plist */; };
+		B1000001 /* InstaFreedomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000002 /* InstaFreedomApp.swift */; };
+		B1000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000004 /* ContentView.swift */; };
+		B1000005 /* BrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000006 /* BrowserView.swift */; };
+		B1000007 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000008 /* SettingsView.swift */; };
+		B1000009 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000A /* WebView.swift */; };
+		B100000B /* ContentFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000C /* ContentFilter.swift */; };
+		B100000D /* NavigationHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000E /* NavigationHandler.swift */; };
+		B100000F /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000010 /* SettingsStore.swift */; };
+		B1000011 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = B1000012 /* Info.plist */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		8D1107252A684F8900B5C8A3 /* InstaFreedomApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstaFreedomApp.swift; sourceTree = "<group>"; };
-		8D1107272A684F8900B5C8A3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		8D1107292A684F8900B5C8A3 /* BrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserView.swift; sourceTree = "<group>"; };
-		8D11072B2A684F8900B5C8A3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
-		8D11072D2A684F8900B5C8A3 /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
-		8D11072F2A684F8900B5C8A3 /* ContentFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentFilter.swift; sourceTree = "<group>"; };
-		8D1107312A684F8900B5C8A3 /* NavigationHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationHandler.swift; sourceTree = "<group>"; };
-		8D1107332A684F8900B5C8A3 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
-		8D1107352A684F8900B5C8A3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		8D1107242A684F8900B5C8A3 /* InstaFreedom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InstaFreedom.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B1000002 /* InstaFreedomApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstaFreedomApp.swift; sourceTree = "<group>"; };
+		B1000004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B1000006 /* BrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserView.swift; sourceTree = "<group>"; };
+		B1000008 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B100000A /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
+		B100000C /* ContentFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentFilter.swift; sourceTree = "<group>"; };
+		B100000E /* NavigationHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationHandler.swift; sourceTree = "<group>"; };
+		B1000010 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		B1000012 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B1000013 /* InstaFreedom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InstaFreedom.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		8D1107212A684F8900B5C8A3 /* Frameworks */ = {
+		B1000014 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -42,90 +42,90 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		8D11071D2A684F8900B5C8A3 = {
+		B1000015 = {
 			isa = PBXGroup;
 			children = (
-				8D11071E2A684F8900B5C8A3 /* InstaFreedom */,
-				8D1107232A684F8900B5C8A3 /* Products */,
+				B1000016 /* InstaFreedom */,
+				B1000017 /* Products */,
 			);
 			sourceTree = "";
 		};
-		8D11071E2A684F8900B5C8A3 /* InstaFreedom */ = {
+		B1000016 /* InstaFreedom */ = {
 			isa = PBXGroup;
 			children = (
-				8D11071F2A684F8900B5C8A3 /* App */,
-				8D1107202A684F8900B5C8A3 /* Views */,
-				8D1107222A684F8900B5C8A3 /* WebView */,
-				8D1107242A684F8900B5C8A3 /* Filtering */,
-				8D1107262A684F8900B5C8A3 /* Navigation */,
-				8D1107282A684F8900B5C8A3 /* Settings */,
-				8D11072A2A684F8900B5C8A3 /* Resources */,
+				B1000018 /* App */,
+				B1000019 /* Views */,
+				B100001A /* WebView */,
+				B100001B /* Filtering */,
+				B100001C /* Navigation */,
+				B100001D /* Settings */,
+				B100001E /* Resources */,
 			);
 			path = InstaFreedom;
 			sourceTree = "<group>";
 		};
-		8D11071F2A684F8900B5C8A3 /* App */ = {
+		B1000018 /* App */ = {
 			isa = PBXGroup;
 			children = (
-				8D1107252A684F8900B5C8A3 /* InstaFreedomApp.swift */,
+				B1000002 /* InstaFreedomApp.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
 		};
-		8D1107202A684F8900B5C8A3 /* Views */ = {
+		B1000019 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				8D1107272A684F8900B5C8A3 /* ContentView.swift */,
-				8D1107292A684F8900B5C8A3 /* BrowserView.swift */,
-				8D11072B2A684F8900B5C8A3 /* SettingsView.swift */,
+				B1000004 /* ContentView.swift */,
+				B1000006 /* BrowserView.swift */,
+				B1000008 /* SettingsView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
 		};
-		8D1107222A684F8900B5C8A3 /* WebView */ = {
+		B100001A /* WebView */ = {
 			isa = PBXGroup;
 			children = (
-				8D11072D2A684F8900B5C8A3 /* WebView.swift */,
+				B100000A /* WebView.swift */,
 			);
 			path = WebView;
 			sourceTree = "<group>";
 		};
-		8D1107242A684F8900B5C8A3 /* Filtering */ = {
+		B100001B /* Filtering */ = {
 			isa = PBXGroup;
 			children = (
-				8D11072F2A684F8900B5C8A3 /* ContentFilter.swift */,
+				B100000C /* ContentFilter.swift */,
 			);
 			path = Filtering;
 			sourceTree = "<group>";
 		};
-		8D1107262A684F8900B5C8A3 /* Navigation */ = {
+		B100001C /* Navigation */ = {
 			isa = PBXGroup;
 			children = (
-				8D1107312A684F8900B5C8A3 /* NavigationHandler.swift */,
+				B100000E /* NavigationHandler.swift */,
 			);
 			path = Navigation;
 			sourceTree = "<group>";
 		};
-		8D1107282A684F8900B5C8A3 /* Settings */ = {
+		B100001D /* Settings */ = {
 			isa = PBXGroup;
 			children = (
-				8D1107332A684F8900B5C8A3 /* SettingsStore.swift */,
+				B1000010 /* SettingsStore.swift */,
 			);
 			path = Settings;
 			sourceTree = "<group>";
 		};
-		8D11072A2A684F8900B5C8A3 /* Resources */ = {
+		B100001E /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				8D1107352A684F8900B5C8A3 /* Info.plist */,
+				B1000012 /* Info.plist */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
 		};
-		8D1107232A684F8900B5C8A3 /* Products */ = {
+		B1000017 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8D1107242A684F8900B5C8A3 /* InstaFreedom.app */,
+				B1000013 /* InstaFreedom.app */,
 			);
 			name = "Products";
 			sourceTree = "<group>";
@@ -133,13 +133,13 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		8D1107222A684F8900B5C8A2 /* InstaFreedom */ = {
+		B100001F /* InstaFreedom */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8D1107252A684F8900B5C8A2 /* Build configuration list for PBXNativeTarget "InstaFreedom" */;
+			buildConfigurationList = B1000020 /* Build configuration list for PBXNativeTarget "InstaFreedom" */;
 			buildPhases = (
-				8D11071F2A684F8900B5C8A2 /* Sources */,
-				8D1107212A684F8900B5C8A3 /* Frameworks */,
-				8D1107232A684F8900B5C8A2 /* Resources */,
+				B1000021 /* Sources */,
+				B1000014 /* Frameworks */,
+				B1000022 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -147,25 +147,25 @@
 			);
 			name = InstaFreedom;
 			productName = InstaFreedom;
-			productReference = 8D1107242A684F8900B5C8A3 /* InstaFreedom.app */;
+			productReference = B1000013 /* InstaFreedom.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		8D11071C2A684F8900B5C8A3 /* Project object */ = {
+		B1000023 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					8D1107222A684F8900B5C8A2 = {
+					B100001F = {
 						CreatedOnToolsVersion = 15.0;
 						DevelopmentTeam = "";
 					};
 				};
 			};
-			buildConfigurationList = 8D11071F2A684F8900B5C8A3 /* Build configuration list for PBXProject "InstaFreedom" */;
+			buildConfigurationList = B1000024 /* Build configuration list for PBXProject "InstaFreedom" */;
 			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -173,46 +173,46 @@
 				en,
 				Base,
 			);
-			mainGroup = 8D11071D2A684F8900B5C8A3;
+			mainGroup = B1000015;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8D1107222A684F8900B5C8A2 /* InstaFreedom */,
+				B100001F /* InstaFreedom */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		8D1107232A684F8900B5C8A2 /* Resources */ = {
+		B1000022 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8D1107362A684F8900B5C8A3 /* Info.plist in Resources */,
+				B1000011 /* Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		8D11071F2A684F8900B5C8A2 /* Sources */ = {
+		B1000021 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8D1107262A684F8900B5C8A3 /* InstaFreedomApp.swift in Sources */,
-				8D1107282A684F8900B5C8A3 /* ContentView.swift in Sources */,
-				8D11072A2A684F8900B5C8A3 /* BrowserView.swift in Sources */,
-				8D11072C2A684F8900B5C8A3 /* SettingsView.swift in Sources */,
-				8D11072E2A684F8900B5C8A3 /* WebView.swift in Sources */,
-				8D1107302A684F8900B5C8A3 /* ContentFilter.swift in Sources */,
-				8D1107322A684F8900B5C8A3 /* NavigationHandler.swift in Sources */,
-				8D1107342A684F8900B5C8A3 /* SettingsStore.swift in Sources */,
+				B1000001 /* InstaFreedomApp.swift in Sources */,
+				B1000003 /* ContentView.swift in Sources */,
+				B1000005 /* BrowserView.swift in Sources */,
+				B1000007 /* SettingsView.swift in Sources */,
+				B1000009 /* WebView.swift in Sources */,
+				B100000B /* ContentFilter.swift in Sources */,
+				B100000D /* NavigationHandler.swift in Sources */,
+				B100000F /* SettingsStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		8D1107262A684F8900B5C8A2 /* Debug */ = {
+		B1000025 /* Debug (Project) */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -277,7 +277,7 @@
 			};
 			name = Debug;
 		};
-		8D1107272A684F8900B5C8A2 /* Release */ = {
+		B1000026 /* Release (Project) */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -307,7 +307,7 @@
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARD_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
@@ -338,7 +338,7 @@
 			};
 			name = Release;
 		};
-		8D1107282A684F8900B5C8A2 /* Debug */ = {
+		B1000027 /* Debug (Target) */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -361,7 +361,7 @@
 			};
 			name = Debug;
 		};
-		8D1107292A684F8900B5C8A2 /* Release */ = {
+		B1000028 /* Release (Target) */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -387,20 +387,20 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		8D1107252A684F8900B5C8A2 /* Build configuration list for PBXNativeTarget "InstaFreedom" */ = {
+		B1000020 /* Build configuration list for PBXNativeTarget "InstaFreedom" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8D1107282A684F8900B5C8A2 /* Debug */,
-				8D1107292A684F8900B5C8A2 /* Release */,
+				B1000027 /* Debug (Target) */,
+				B1000028 /* Release (Target) */,
 			);
 			defaultConfigurationIsRelease = 0;
 			defaultConfigurationName = Release;
 		};
-		8D11071F2A684F8900B5C8A3 /* Build configuration list for PBXProject "InstaFreedom" */ = {
+		B1000024 /* Build configuration list for PBXProject "InstaFreedom" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8D1107262A684F8900B5C8A2 /* Debug */,
-				8D1107272A684F8900B5C8A2 /* Release */,
+				B1000025 /* Debug (Project) */,
+				B1000026 /* Release (Project) */,
 			);
 			defaultConfigurationIsRelease = 0;
 			defaultConfigurationName = Release;
@@ -408,5 +408,5 @@
 /* End XCConfigurationList section */
 
 	};
-	rootObject = 8D11071C2A684F8900B5C8A3 /* Project object */;
+	rootObject = B1000023 /* Project object */;
 }
